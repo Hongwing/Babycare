@@ -1,0 +1,482 @@
+[
+  {
+    "index": 1,
+    "title": "两只老虎",
+    "duration_sec": 90,
+    "local": "audio/01.m4a"
+  },
+  {
+    "index": 2,
+    "title": "大象先生",
+    "duration_sec": 112,
+    "local": "audio/02.m4a"
+  },
+  {
+    "index": 3,
+    "title": "稻草里的火鸡",
+    "duration_sec": 102,
+    "local": "audio/03.m4a"
+  },
+  {
+    "index": 4,
+    "title": "小毛驴",
+    "duration_sec": 131,
+    "local": "audio/04.m4a"
+  },
+  {
+    "index": 5,
+    "title": "萤火虫",
+    "duration_sec": 104,
+    "local": "audio/05.m4a"
+  },
+  {
+    "index": 6,
+    "title": "祝你生日快乐",
+    "duration_sec": 140,
+    "local": "audio/06b.m4a"
+  },
+  {
+    "index": 7,
+    "title": "哈巴狗",
+    "duration_sec": 106,
+    "local": "audio/07.m4a"
+  },
+  {
+    "index": 8,
+    "title": "小羊",
+    "duration_sec": 109,
+    "local": "audio/08.m4a"
+  },
+  {
+    "index": 9,
+    "title": "鸽子",
+    "duration_sec": 122,
+    "local": "audio/09.m4a"
+  },
+  {
+    "index": 10,
+    "title": "猪小弟",
+    "duration_sec": 105,
+    "local": "audio/10.m4a"
+  },
+  {
+    "index": 11,
+    "title": "小猴子",
+    "duration_sec": 136,
+    "local": "audio/11.m4a"
+  },
+  {
+    "index": 12,
+    "title": "蜜蜂做工",
+    "duration_sec": 114,
+    "local": "audio/12.m4a"
+  },
+  {
+    "index": 13,
+    "title": "老鹰抓小鸡",
+    "duration_sec": 44,
+    "local": "audio/13.m4a"
+  },
+  {
+    "index": 14,
+    "title": "鱼儿水中游",
+    "duration_sec": 110,
+    "local": "audio/14.m4a"
+  },
+  {
+    "index": 15,
+    "title": "小老鼠",
+    "duration_sec": 118,
+    "local": "audio/15.m4a"
+  },
+  {
+    "index": 16,
+    "title": "小马",
+    "duration_sec": 134,
+    "local": "audio/16.m4a"
+  },
+  {
+    "index": 17,
+    "title": "小白兔",
+    "duration_sec": 114,
+    "local": "audio/17.m4a"
+  },
+  {
+    "index": 18,
+    "title": "三只小猫",
+    "duration_sec": 116,
+    "local": "audio/18.m4a"
+  },
+  {
+    "index": 19,
+    "title": "小水牛",
+    "duration_sec": 148,
+    "local": "audio/19.m4a"
+  },
+  {
+    "index": 20,
+    "title": "数蛤蟆",
+    "duration_sec": 108,
+    "local": "audio/20.m4a"
+  },
+  {
+    "index": 21,
+    "title": "妈妈的眼睛",
+    "duration_sec": 112,
+    "local": "audio/21.m4a"
+  },
+  {
+    "index": 22,
+    "title": "玩具国",
+    "duration_sec": 85,
+    "local": "audio/22.m4a"
+  },
+  {
+    "index": 23,
+    "title": "蝴蝶",
+    "duration_sec": 100,
+    "local": "audio/23.m4a"
+  },
+  {
+    "index": 24,
+    "title": "我是一部垃圾车",
+    "duration_sec": 105,
+    "local": "audio/24.m4a"
+  },
+  {
+    "index": 25,
+    "title": "荡秋千",
+    "duration_sec": 115,
+    "local": "audio/25.m4a"
+  },
+  {
+    "index": 26,
+    "title": "我是只小小鸟",
+    "duration_sec": 112,
+    "local": "audio/26.m4a"
+  },
+  {
+    "index": 27,
+    "title": "只要我长大",
+    "duration_sec": 92,
+    "local": "audio/27.m4a"
+  },
+  {
+    "index": 28,
+    "title": "小星星",
+    "duration_sec": 136,
+    "local": "audio/28.m4a"
+  },
+  {
+    "index": 29,
+    "title": "我的朋友在那里",
+    "duration_sec": 112,
+    "local": "audio/29.m4a"
+  },
+  {
+    "index": 30,
+    "title": "蜗牛",
+    "duration_sec": 99,
+    "local": "audio/30.m4a"
+  },
+  {
+    "index": 31,
+    "title": "郊游",
+    "duration_sec": 92,
+    "local": "audio/31.m4a"
+  },
+  {
+    "index": 32,
+    "title": "母鸭带小鸭",
+    "duration_sec": 121,
+    "local": "audio/32.m4a"
+  },
+  {
+    "index": 33,
+    "title": "娃娃国",
+    "duration_sec": 115,
+    "local": "audio/33.m4a"
+  },
+  {
+    "index": 34,
+    "title": "不倒翁",
+    "duration_sec": 115,
+    "local": "audio/34.m4a"
+  },
+  {
+    "index": 35,
+    "title": "手牵手",
+    "duration_sec": 136,
+    "local": "audio/35.m4a"
+  },
+  {
+    "index": 36,
+    "title": "跷跷板",
+    "duration_sec": 86,
+    "local": "audio/36.m4a"
+  },
+  {
+    "index": 37,
+    "title": "举你的右手摆一摆",
+    "duration_sec": 94,
+    "local": "audio/37.m4a"
+  },
+  {
+    "index": 38,
+    "title": "妹妹背着洋娃娃",
+    "duration_sec": 85,
+    "local": "audio/38.m4a"
+  },
+  {
+    "index": 39,
+    "title": "下雨",
+    "duration_sec": 112,
+    "local": "audio/39.m4a"
+  },
+  {
+    "index": 40,
+    "title": "拍拍手",
+    "duration_sec": 123,
+    "local": "audio/40.m4a"
+  },
+  {
+    "index": 41,
+    "title": "我有一只小小手",
+    "duration_sec": 111,
+    "local": "audio/41.m4a"
+  },
+  {
+    "index": 42,
+    "title": "大公鸡，老母鸡",
+    "duration_sec": 112,
+    "local": "audio/42.m4a"
+  },
+  {
+    "index": 43,
+    "title": "快乐的歌唱家",
+    "duration_sec": 147,
+    "local": "audio/43.m4a"
+  },
+  {
+    "index": 44,
+    "title": "打电话",
+    "duration_sec": 109,
+    "local": "audio/44.m4a"
+  },
+  {
+    "index": 45,
+    "title": "快乐音乐会",
+    "duration_sec": 108,
+    "local": "audio/45.m4a"
+  },
+  {
+    "index": 46,
+    "title": "小鸭和小鸡",
+    "duration_sec": 93,
+    "local": "audio/46.m4a"
+  },
+  {
+    "index": 47,
+    "title": "写字歌",
+    "duration_sec": 145,
+    "local": "audio/47.m4a"
+  },
+  {
+    "index": 48,
+    "title": "小小雨点",
+    "duration_sec": 107,
+    "local": "audio/48.m4a"
+  },
+  {
+    "index": 49,
+    "title": "夏天的雷雨",
+    "duration_sec": 158,
+    "local": "audio/49.m4a"
+  },
+  {
+    "index": 50,
+    "title": "小雪花",
+    "duration_sec": 170,
+    "local": "audio/50.m4a"
+  },
+  {
+    "index": 51,
+    "title": "数鸭子",
+    "duration_sec": 176,
+    "local": "audio/51.m4a"
+  },
+  {
+    "index": 52,
+    "title": "刷牙歌",
+    "duration_sec": 72,
+    "local": "audio/52.m4a"
+  },
+  {
+    "index": 53,
+    "title": "洗手",
+    "duration_sec": 94,
+    "local": "audio/53.m4a"
+  },
+  {
+    "index": 54,
+    "title": "剪指甲",
+    "duration_sec": 82,
+    "local": "audio/54.m4a"
+  },
+  {
+    "index": 55,
+    "title": "讲卫生",
+    "duration_sec": 124,
+    "local": "audio/55.m4a"
+  },
+  {
+    "index": 56,
+    "title": "小弟弟早早起",
+    "duration_sec": 91,
+    "local": "audio/56.m4a"
+  },
+  {
+    "index": 57,
+    "title": "小鸭子乖乖乖",
+    "duration_sec": 158,
+    "local": "audio/57.m4a"
+  },
+  {
+    "index": 58,
+    "title": "幼儿园里好事多",
+    "duration_sec": 125,
+    "local": "audio/58.m4a"
+  },
+  {
+    "index": 59,
+    "title": "洗手绢",
+    "duration_sec": 142,
+    "local": "audio/59.m4a"
+  },
+  {
+    "index": 60,
+    "title": "学洗手",
+    "duration_sec": 139,
+    "local": "audio/60.m4a"
+  },
+  {
+    "index": 61,
+    "title": "我的好妈妈",
+    "duration_sec": 131,
+    "local": "audio/61.m4a"
+  },
+  {
+    "index": 62,
+    "title": "李小多分果果",
+    "duration_sec": 138,
+    "local": "audio/62.m4a"
+  },
+  {
+    "index": 63,
+    "title": "谢谢好叔叔",
+    "duration_sec": 143,
+    "local": "audio/63.m4a"
+  },
+  {
+    "index": 64,
+    "title": "交通规则歌",
+    "duration_sec": 136,
+    "local": "audio/64.m4a"
+  },
+  {
+    "index": 65,
+    "title": "我是一粒米",
+    "duration_sec": 133,
+    "local": "audio/65.m4a"
+  },
+  {
+    "index": 66,
+    "title": "爱护小树苗",
+    "duration_sec": 145,
+    "local": "audio/66.m4a"
+  },
+  {
+    "index": 67,
+    "title": "踢踏踢踏",
+    "duration_sec": 98,
+    "local": "audio/67.m4a"
+  },
+  {
+    "index": 68,
+    "title": "好孩子要诚实",
+    "duration_sec": 143,
+    "local": "audio/68.m4a"
+  },
+  {
+    "index": 69,
+    "title": "小乌鸦爱妈妈",
+    "duration_sec": 121,
+    "local": "audio/69.m4a"
+  },
+  {
+    "index": 70,
+    "title": "积少成多",
+    "duration_sec": 100,
+    "local": "audio/70.m4a"
+  },
+  {
+    "index": 71,
+    "title": "小朋友爱祖国",
+    "duration_sec": 99,
+    "local": "audio/71.m4a"
+  },
+  {
+    "index": 72,
+    "title": "快乐小舞曲",
+    "duration_sec": 117,
+    "local": "audio/72.m4a"
+  },
+  {
+    "index": 73,
+    "title": "同唱一首歌",
+    "duration_sec": 122,
+    "local": "audio/73.m4a"
+  },
+  {
+    "index": 74,
+    "title": "小海军",
+    "duration_sec": 135,
+    "local": "audio/74.m4a"
+  },
+  {
+    "index": 75,
+    "title": "数高楼",
+    "duration_sec": 139,
+    "local": "audio/75.m4a"
+  },
+  {
+    "index": 76,
+    "title": "和平鸽",
+    "duration_sec": 176,
+    "local": "audio/76.m4a"
+  },
+  {
+    "index": 77,
+    "title": "祖国祖国我们爱你",
+    "duration_sec": 123,
+    "local": "audio/77.m4a"
+  },
+  {
+    "index": 78,
+    "title": "值日生歌",
+    "duration_sec": 151,
+    "local": "audio/78.m4a"
+  },
+  {
+    "index": 79,
+    "title": "洒水车",
+    "duration_sec": 82,
+    "local": "audio/79.m4a"
+  },
+  {
+    "index": 80,
+    "title": "洗澡",
+    "duration_sec": 148,
+    "local": "audio/80.m4a"
+  }
+]

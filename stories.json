@@ -1,0 +1,72 @@
+[
+  {
+    "index": 1,
+    "title": "龟兔赛跑",
+    "narrator": "丹丹姐姐",
+    "duration_sec": 333,
+    "local": "story/01.m4a"
+  },
+  {
+    "index": 2,
+    "title": "三只小猪",
+    "narrator": "林子姐姐",
+    "duration_sec": 283,
+    "local": "story/02.m4a"
+  },
+  {
+    "index": 3,
+    "title": "乌鸦喝水",
+    "narrator": "安娜妈咪",
+    "duration_sec": 211,
+    "local": "story/03.m4a"
+  },
+  {
+    "index": 4,
+    "title": "小马过河",
+    "narrator": "睡衣哥哥",
+    "duration_sec": 316,
+    "local": "story/04.m4a"
+  },
+  {
+    "index": 5,
+    "title": "猴子捞月",
+    "narrator": "睡衣哥哥",
+    "duration_sec": 260,
+    "local": "story/05.m4a"
+  },
+  {
+    "index": 6,
+    "title": "狼来了",
+    "narrator": "飞飞姐姐",
+    "duration_sec": 313,
+    "local": "story/06.m4a"
+  },
+  {
+    "index": 7,
+    "title": "小壁虎借尾巴",
+    "narrator": "飞飞姐姐",
+    "duration_sec": 211,
+    "local": "story/07.m4a"
+  },
+  {
+    "index": 8,
+    "title": "小蝌蚪找妈妈",
+    "narrator": "晚安妈妈",
+    "duration_sec": 400,
+    "local": "story/08.m4a"
+  },
+  {
+    "index": 9,
+    "title": "司马光砸缸",
+    "narrator": "甜甜阿姨",
+    "duration_sec": 196,
+    "local": "story/09.m4a"
+  },
+  {
+    "index": 10,
+    "title": "画蛇添足",
+    "narrator": "飞飞姐姐",
+    "duration_sec": 353,
+    "local": "story/10.m4a"
+  }
+]
